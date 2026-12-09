@@ -18,6 +18,20 @@ Choose where the seat shaker signal is sent.
 | Mix Out | The seat shaker signal is sent to the Mix Out. Both outputs carry the same signal. |
 | Mix Out Diff | The seat shaker signal is sent to the Mix Out. The left and right outputs carry the same signal with inverted polarity. |
 
+For **Mix Out Diff**, use a dual-RCA-to-XLR cable to connect both Mix Out jacks to one
+balanced line input on the shaker amplifier.
+
+| XLR pin | Connect to |
+| --- | --- |
+| 1 (shield) | Both RCA outer contacts |
+| 2 (hot) | Left RCA center pin |
+| 3 (cold) | Right RCA center pin |
+
+![Mix Out Diff wiring to a male XLR shown from the solder side. Both RCA shields connect to pin 1, left signal to pin 2, and right signal to pin 3.](images/seat-shaker-mix-out-diff-wiring.svg)
+
+Use the pin numbers marked on the XLR connector. Keep the two RCA center pins separate.
+If your amplifier has a single RCA input, select **Mix Out** and use either RCA jack.
+
 !!! note
     When **Sub Out** is selected, that output is highlighted in yellow on the Speaker Map on the
     [Speakers](speaker-setup.md) page, so you can always see which physical output the seat shaker
