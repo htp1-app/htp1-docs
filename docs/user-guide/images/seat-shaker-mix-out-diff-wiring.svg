@@ -33,7 +33,7 @@
     </g>
   </defs>
 
-  <rect x="1" y="1" width="738" height="338" rx="14" fill="#fff" stroke="#c3ced8" stroke-width="2"/>
+  <rect width="740" height="340" fill="#fff"/>
 
   <use href="#rca-plug" x="29" y="113" color="#d7e2ed"/>
   <use href="#rca-plug" x="29" y="266" color="#d26950"/>
