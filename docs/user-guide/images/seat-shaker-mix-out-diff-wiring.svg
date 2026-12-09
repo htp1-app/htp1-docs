@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" role="img"
+     aria-labelledby="title description">
+  <title id="title">HTP-1 Mix Out Diff to a balanced XLR input</title>
+  <desc id="description">Both RCA outer contacts connect to XLR pin 1. The left RCA center pin
+    connects to pin 2 and the right RCA center pin connects to pin 3. The male XLR is shown
+    from the solder side with pin 2 at upper left, pin 1 at upper right and pin 3 below.</desc>
+  <defs>
+    <linearGradient id="rca-metal" x2="0" y2="1">
+      <stop stop-color="#a2acb8"/>
+      <stop offset=".4" stop-color="#edf1f5"/>
+      <stop offset="1" stop-color="#a2acb8"/>
+    </linearGradient>
+    <linearGradient id="rca-grip" x2="0" y2="1">
+      <stop stop-color="#515d6a"/>
+      <stop offset=".4" stop-color="#384451"/>
+      <stop offset="1" stop-color="#242f3c"/>
+    </linearGradient>
+    <g id="rca-plug" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M182 0H197" fill="none" stroke="#526274" stroke-width="5"/>
+      <path d="M6 -3.5H48V3.5H6A3.5 3.5 0 0 1 6 -3.5Z"
+            fill="#d9b46d" stroke="#84612b"/>
+      <rect x="40" y="-7" width="24" height="14" rx="2" fill="#f3f6f9" stroke="#8794a2"/>
+      <path d="M32 -12H59V-6H32L29 -8V-10ZM32 12H59V6H32L29 8V10Z"
+            fill="url(#rca-metal)" stroke="#657483"/>
+      <rect x="55" y="-15" width="20" height="30" rx="2" fill="url(#rca-metal)" stroke="#657483"/>
+      <path d="M139 -13H152L183 -5V5L152 13H139Z" fill="#384451" stroke="#242f3c"/>
+      <path d="M156 -10V10M164 -8V8M172 -6V6" fill="none" stroke="#8c99a7"/>
+      <path d="M77 -19H134Q144 -19 150 -13V13Q144 19 134 19H77Q70 19 70 12V-12Q70 -19 77 -19Z"
+            fill="url(#rca-grip)" stroke="#242f3c"/>
+      <path d="M78 -18H85V18H78Z" fill="currentColor"/>
+      <path d="M96 -10H131M96 -5H131M96 0H131M96 5H131M96 10H131"
+            fill="none" stroke="#778594" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <rect x="1" y="1" width="738" height="338" rx="14" fill="#fff" stroke="#c3ced8" stroke-width="2"/>
+
+  <use href="#rca-plug" x="29" y="113" color="#d7e2ed"/>
+  <use href="#rca-plug" x="29" y="266" color="#d26950"/>
+  <circle cx="613" cy="184" r="91" fill="#f3f6f9" stroke="#526274" stroke-width="2"/>
+  <circle cx="613" cy="184" r="81" fill="#fff" stroke="#c3ced8" stroke-width="1.5"/>
+
+  <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M226 113L247 98H575V154" stroke="#155db0"/>
+    <path d="M226 266L247 281H613V222" stroke="#a23f1e"/>
+    <path d="M226 113L247 131H365V249H247L226 266M365 192H651V154" stroke="#526274"/>
+  </g>
+  <circle cx="365" cy="192" r="4.5" fill="#526274"/>
+
+  <g stroke-width="2">
+    <circle cx="575" cy="154" r="15" fill="#eaf3ff" stroke="#155db0"/>
+    <circle cx="651" cy="154" r="15" fill="#edf1f5" stroke="#526274"/>
+    <circle cx="613" cy="222" r="15" fill="#fff0e8" stroke="#a23f1e"/>
+  </g>
+
+  <g font-family="system-ui, sans-serif" fill="#1c2836">
+    <g font-size="20" font-weight="700">
+      <text x="29" y="41">HTP-1 Mix Out</text>
+      <text x="613" y="41" text-anchor="middle">Male XLR</text>
+    </g>
+    <g font-size="17">
+      <text x="613" y="63" text-anchor="middle">Solder side</text>
+      <text x="29" y="78" font-weight="600">Left RCA</text>
+      <text x="29" y="231" font-weight="600">Right RCA</text>
+      <text x="247" y="87" fill="#155db0">Center pin</text>
+      <text x="247" y="155" fill="#526274">Outer contact</text>
+      <text x="247" y="239" fill="#526274">Outer contact</text>
+      <text x="247" y="307" fill="#a23f1e">Center pin</text>
+    </g>
+    <g font-size="18" font-weight="700" text-anchor="middle">
+      <text x="575" y="160">2</text>
+      <text x="651" y="160">1</text>
+      <text x="613" y="228">3</text>
+    </g>
+  </g>
+</svg>
