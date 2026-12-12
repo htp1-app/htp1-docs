@@ -28,7 +28,7 @@ the RCA end.
 | 2 (hot) | Left RCA center pin |
 | 3 (cold) | Right RCA center pin |
 
-![Mix Out Diff wiring to a male XLR shown from the solder side. The left RCA outer contact connects to pin 1, left signal to pin 2, and right signal to pin 3.](images/seat-shaker-mix-out-diff-wiring.svg)
+![The left and right RCA center wires twist together inside one shared shield and connect to XLR pins 2 and 3, respectively. The shield connects the left RCA outer contact to pin 1. The male XLR is shown from the solder side.](images/seat-shaker-mix-out-diff-wiring.svg)
 
 Connect the shield to just one RCA outer contact. Use the pin numbers marked on the XLR
 connector and keep the two RCA center pins separate.
