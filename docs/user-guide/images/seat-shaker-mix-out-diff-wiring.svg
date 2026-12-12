@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" role="img"
      aria-labelledby="title description">
   <title id="title">HTP-1 Mix Out Diff to a balanced XLR input</title>
-  <desc id="description">Both RCA outer contacts connect to XLR pin 1. The left RCA center pin
-    connects to pin 2 and the right RCA center pin connects to pin 3. The male XLR is shown
-    from the solder side with pin 2 at upper left, pin 1 at upper right and pin 3 below.</desc>
+  <desc id="description">XLR pin 1 connects to one RCA outer contact, shown on the left.
+    The left RCA center pin connects to pin 2 and the right RCA center pin connects to pin 3.
+    The male XLR is shown from the solder side with pin 2 at upper left, pin 1 at upper right
+    and pin 3 below.</desc>
   <defs>
     <linearGradient id="rca-metal" x2="0" y2="1">
       <stop stop-color="#a2acb8"/>
@@ -41,10 +42,9 @@
 
   <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M212 107H232L247 98H575V154" stroke="#155db0"/>
-    <path d="M212 272H232L247 281H613V222" stroke="#a23f1e"/>
-    <path d="M212 119H232L247 131H365V249H247L232 260H212M365 192H651V154" stroke="#526274"/>
+    <path d="M212 266H232L247 281H613V222" stroke="#a23f1e"/>
+    <path d="M212 119H232L247 131H365V192H651V154" stroke="#526274"/>
   </g>
-  <circle cx="365" cy="192" r="4.5" fill="#526274"/>
 
   <g stroke-width="2">
     <circle cx="575" cy="154" r="15" fill="#eaf3ff" stroke="#155db0"/>
@@ -63,7 +63,6 @@
       <text x="29" y="231" font-weight="600">Right RCA</text>
       <text x="247" y="87" fill="#155db0">Center pin</text>
       <text x="247" y="155" fill="#526274">Outer contact</text>
-      <text x="247" y="239" fill="#526274">Outer contact</text>
       <text x="247" y="307" fill="#a23f1e">Center pin</text>
     </g>
     <g font-size="18" font-weight="700" text-anchor="middle">
