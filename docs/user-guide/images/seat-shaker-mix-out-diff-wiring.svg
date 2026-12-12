@@ -1,11 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 340" role="img"
      aria-labelledby="title description">
   <title id="title">HTP-1 Mix Out Diff to a balanced XLR input</title>
-  <desc id="description">XLR pin 1 connects to one RCA outer contact, shown on the left.
-    The left RCA center pin connects to pin 2 and the right RCA center pin connects to pin 3.
+  <desc id="description">Both signal wires twist together inside one shield. The shield connects to XLR pin 1
+    and one RCA outer contact, shown on the left. The left RCA center pin connects to pin 2
+    and the right RCA center pin connects to pin 3.
     The male XLR is shown from the solder side with pin 2 at upper left, pin 1 at upper right
     and pin 3 below.</desc>
   <defs>
+    <path id="left-twist" d="M300 159C316 159 316 189 332 189S348 159 364 159
+      S380 189 396 189S412 159 428 159S444 189 460 189S476 159 492 159"/>
+    <path id="right-twist" d="M300 189C316 189 316 159 332 159S348 189 364 189
+      S380 159 396 159S412 189 428 189S444 159 460 159S476 189 492 189"/>
+    <clipPath id="left-overpasses">
+      <path d="M309 149h14v50h-14zM373 149h14v50h-14zM437 149h14v50h-14z"/>
+    </clipPath>
     <linearGradient id="rca-metal" x2="0" y2="1">
       <stop stop-color="#a2acb8"/>
       <stop offset=".4" stop-color="#edf1f5"/>
@@ -40,10 +48,18 @@
   <circle cx="613" cy="184" r="91" fill="#f3f6f9" stroke="#526274" stroke-width="2"/>
   <circle cx="613" cy="184" r="81" fill="#fff" stroke="#c3ced8" stroke-width="1.5"/>
 
+  <rect x="300" y="141" width="192" height="66" rx="5" fill="#f3f6f9"/>
   <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M212 107H232L247 98H575V154" stroke="#155db0"/>
-    <path d="M212 266H232L247 281H613V222" stroke="#a23f1e"/>
-    <path d="M212 119H232L247 131H365V192H651V154" stroke="#526274"/>
+    <path d="M212 107H232L300 141H502L532 116H651V154M300 207H492" stroke="#526274"/>
+    <path d="M212 119H232L300 159M492 159H575" stroke="#155db0"/>
+    <use href="#left-twist" stroke="#155db0"/>
+    <use href="#right-twist" stroke="#f3f6f9" stroke-width="8"/>
+    <use href="#right-twist" stroke="#a23f1e"/>
+    <g clip-path="url(#left-overpasses)">
+      <use href="#left-twist" stroke="#f3f6f9" stroke-width="8"/>
+      <use href="#left-twist" stroke="#155db0"/>
+    </g>
+    <path d="M212 266H232L300 189M492 189H508L535 222H613" stroke="#a23f1e"/>
   </g>
 
   <g stroke-width="2">
@@ -61,9 +77,11 @@
       <text x="613" y="63" text-anchor="middle">Solder side</text>
       <text x="29" y="78" font-weight="600">Left RCA</text>
       <text x="29" y="231" font-weight="600">Right RCA</text>
-      <text x="247" y="87" fill="#155db0">Center pin</text>
-      <text x="247" y="155" fill="#526274">Outer contact</text>
-      <text x="247" y="307" fill="#a23f1e">Center pin</text>
+      <text x="221" y="95" fill="#526274">Outer contact</text>
+      <text x="170" y="161" fill="#155db0">Center pin</text>
+      <text x="237" y="286" fill="#a23f1e">Center pin</text>
+      <text x="396" y="128" text-anchor="middle" fill="#526274">Shared shield</text>
+      <text x="396" y="231" text-anchor="middle">Twisted pair</text>
     </g>
     <g font-size="18" font-weight="700" text-anchor="middle">
       <text x="575" y="160">2</text>
