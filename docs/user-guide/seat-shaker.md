@@ -24,13 +24,14 @@ the RCA end.
 
 | XLR pin | Connect to |
 | --- | --- |
-| 1 (shield) | Both RCA outer contacts |
+| 1 (shield) | Either RCA outer contact (left shown) |
 | 2 (hot) | Left RCA center pin |
 | 3 (cold) | Right RCA center pin |
 
-![Mix Out Diff wiring to a male XLR shown from the solder side. Both RCA shields connect to pin 1, left signal to pin 2, and right signal to pin 3.](images/seat-shaker-mix-out-diff-wiring.svg)
+![Mix Out Diff wiring to a male XLR shown from the solder side. The left RCA outer contact connects to pin 1, left signal to pin 2, and right signal to pin 3.](images/seat-shaker-mix-out-diff-wiring.svg)
 
-Use the pin numbers marked on the XLR connector. Keep the two RCA center pins separate.
+Connect the shield to just one RCA outer contact. Use the pin numbers marked on the XLR
+connector and keep the two RCA center pins separate.
 If your amplifier has a single RCA input, select **Mix Out** and use either RCA jack.
 
 !!! note
