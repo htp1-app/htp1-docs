@@ -126,7 +126,7 @@ The speaker editor currently offers the following configurations, subject to the
 | **7 speakers**: L/R Front + Center + L/R Surround + L/R Rear/Back | 0, 2, 4, or 6 speakers |
 | **9 speakers**: L/R Front + Center + L/R Surround + L/R Rear + L/R Wide | 0, 2, 4, or 6 speakers |
 
-*Refer to the table below regarding upper level options. The editor does not allow saving an eight-speaker main level configuration. **L/R Wide** requires both **Center** and **L/R Rear Surround**, which is why the main level jumps from 7 to 9.
+\* Refer to the table below regarding upper level options. The editor does not allow saving an eight-speaker main level configuration. **L/R Wide** requires both **Center** and **L/R Rear Surround**, which is why the main level jumps from 7 to 9.
 
 The upper level table on the Speakers page is named **Upper Speaker Outputs**, with the subtitle *"Maximum of 6 highs/tops allowed."* Beyond the counts above, a few pairs depend on each other:
 
