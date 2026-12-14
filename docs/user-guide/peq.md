@@ -16,24 +16,24 @@ The PEQ filters use biquad equations based on Robert Bristow-Johnson’s Audio E
 
 ## Turning PEQ On and Off
 
-The **PEQ** page heading shows **Parametric Equalization on** or **off**, along with the current placement — for example "PEQ pre". Use the button to turn PEQ on or off.
+Use the switch beside **PEQ** to turn it on or off. The badge shows the current placement, **pre** or **post**.
 
-When PEQ is off, an alert reminds you that band settings can still be changed, but they will have no effect until PEQ is turned on.
+When PEQ is off, you can still edit unlocked bands. Changes take effect when you turn PEQ on.
 
 With PEQ placed **Pre**, filter editing remains available even when BC or ART calibrations are stored.
-With PEQ placed **Post**, storing any BC or ART calibration locks PEQ editing. See
+With PEQ placed **Post**, a BC or ART calibration stored in any speaker layout locks the PEQ switch and band editing. See
 [PEQ Placement](#peq-placement).
 
-![PEQ page showing the on/off button, Change PEQ Configuration button, and response chart](images/ui-peq.jpg)
+![PEQ page showing the on/off switch, PEQ Placement button, and response chart](images/ui-peq.jpg)
 
 ## Chart and Editor
 
-The PEQ page shows a response chart for the bands you have set. Two buttons above the chart switch between views:
+The PEQ page shows a response chart for the bands you have set. Two buttons below the chart switch between views:
 
 - **Chart** — a read-only plot of the combined response.
-- **Editor** — an interactive chart where you can drag a band's marker to change its frequency and gain, and drag its edges to change Q. The Editor is available when grouping **By Channel** on wider screens. Phone layouts keep the chart and the numeric fields and sliders.
+- **Editor** — an interactive chart where you can drag a band's marker to change its frequency and gain, and drag its edges to change Q. The Editor is available when grouping **By Channel** on wider screens if PEQ editing is unlocked. Phone layouts keep the chart and the numeric fields and sliders.
 
-![PEQ Editor showing two example filters and the selected band’s frequency, gain and Q handles](images/ui-peq-editor-crop.png)
+![PEQ Editor showing two example filters and the frequency, gain and Q sliders for band 1](images/ui-peq-editor-crop.png)
 
 *PEQ Editor with two example filters. Drag a numbered marker to change frequency and gain, or its side handles to adjust Q. Values are illustrative, not recommended settings.*
 
@@ -55,18 +55,21 @@ Each band has the following controls:
 | Control | Range | Notes |
 |---|---|---|
 | Center Frequency | 15–20000 Hz | New edits use whole-Hz steps. |
-| Gain | −63 to 20 dB | New edits use 0.5 dB steps. A gain of 0 dB is equivalent to bypassing the filter. |
+| Gain | −63 to 20 dB | New edits use 0.5 dB steps. The slider covers −12 to +12 dB. Use the numeric field for the full range. A gain of 0 dB is equivalent to bypassing a PEQ or shelving filter. |
 | Q | 0.1–10 | Hidden for filter types that don't use Q. |
 | Filter Type | PEQ, Low Shelf, High Shelf, All Pass 1st Order, All Pass 2nd Order, LPF, HPF | Available fields depend on type. |
-| Bypass | on/off | Turns the individual band off without losing its settings. |
+| Bypass | on/off | Turns the band off without losing its settings. Turn Bypass off to edit it again. Bypass also toggles the same band on linked channels. |
 | Reset | — | Resets that one band back to a flat, unmodified state. |
 
 Available frequency, gain and Q fields depend on the selected type. Frequency sets the center or
 corner, gain the boost or cut, and Q the bandwidth or response shape.
 
-An inline slider panel (the gear icon on each row) gives you frequency, gain and Q sliders with step buttons, if you prefer dragging to typing numbers.
+Click the gear icon on a row to show the sliders. On a phone, tap the band or channel,
+then **Show sliders**. The **−** and **+** frequency buttons use 1 Hz steps up to 150 Hz, 10 Hz
+steps from 150 Hz to 1 kHz and 100 Hz steps above 1 kHz. From 155 Hz, for example,
+**−** moves to 150 Hz and **+** to 160 Hz.
 
-Channels or bands with active, non-zero settings are marked with an asterisk.
+An asterisk marks a channel or band with nonzero gain. **BEQ** marks filters applied from the [Bass EQ](bass-eq.md) catalogue.
 
 !!! warning
     Applying large EQ boosts can cause digital clipping. Check the [Peak Monitor](peak-monitor.md)
@@ -113,16 +116,16 @@ During a Dirac Live calibration, the measurement signal is injected at the Dirac
 
 Two things drive this choice:
 
-1. **Correcting the input signal** — restoring bass that was filtered out during mastering, or compensating for a listener's hearing. This requires PEQ **pre**, so the correction is applied to the source signal before bass management and Dirac Live process it.
+1. **Correcting the input signal** — restoring bass that was filtered out during mastering, or compensating for a listener's hearing. Use PEQ **pre** so the correction is applied to the source signal before bass management and Dirac Live process it.
 2. **Correcting speakers or the room** — use PEQ **post**, so the correction is applied to the final signal sent to each speaker. This also allows the correction to be included in a subsequent Dirac Live calibration.
 
-Open the **Advanced PEQ Options** dialog to change placement. On the PEQ page, the **Change PEQ Configuration** button at the top is always visible. On the Calibration page, the same control lives under an **Advanced PEQ Options** heading, but only when **Show Advanced Settings** is turned on.
+Open the **Advanced PEQ Options** dialog to change placement. On the PEQ page, the **PEQ Placement** button at the top is always visible. On the Calibration page, the same control lives under an **Advanced PEQ Options** heading, but only when **Show Advanced Settings** is turned on.
 
-![Change PEQ Configuration button on the PEQ page](images/ui-peq-options-button.jpg)
+![PEQ Placement button on the PEQ page](images/ui-peq-options-button.jpg)
 
 ![Advanced PEQ Options dialog with pre-Dirac Live (default) and post-Dirac Live radio buttons](images/ui-peq-options-dialog-crop.png)
 
-The dialog stages your choice locally — nothing is applied until you click **Save**. A banner reads *"You have unsaved changes. Click Save to apply them."* until you do.
+Choose **Pre** or **Post**, then click **Save** to apply the change to all speaker layouts and calibration slots. **Cancel** discards the change.
 
 - **Pre (default).** Use this for source-signal correction, such as Bass EQ (BEQ) or hearing compensation. Because Pre PEQ operates before bass management, it processes the LFE signal rather than the individual subwoofer outputs.
 - **Post (advanced).** Use this for speaker or room correction before running Dirac Live. Because Post PEQ is included in the Dirac Live measurements, it can be used to deliberately pre-compensate the speakers before calibration.
@@ -132,7 +135,7 @@ The dialog stages your choice locally — nothing is applied until you click **S
 
 Two separate locks can appear here, and they are not the same thing: one prevents editing the PEQ filters themselves, while the other prevents changing between **Pre** and **Post** placement.
 
-The locks depend on PEQ placement and whether any slot contains a BC or ART calibration:
+The HTP-1 checks every slot in every speaker layout for BC or ART filters. The locks remain in effect even if you select a different slot, change layouts or turn Dirac Live off.
 
 | PEQ placement | BC or ART calibration stored | Edit PEQ filters | Change placement |
 |---|---|---|---|
@@ -141,8 +144,14 @@ The locks depend on PEQ placement and whether any slot contains a BC or ART cali
 | Post | No | Available | Available |
 | Post | Yes | Locked | Locked |
 
-These restrictions consider all stored slots, not only the selected slot. Remove all BC and ART
-calibrations to unlock placement changes or locked Post PEQ editing.
+The lock message lists the speaker layouts and slots containing BC or ART filters. To release
+these locks, remove all BC and ART filters from all layouts.
+
+Placement changes and **Post** editing are also blocked while the Dirac Live app is connected,
+while filters are being updated or if the HTP-1 cannot verify the stored filter types.
+
+[Bass EQ](bass-eq.md) is available at **Pre** and when **Post** editing is unlocked.
+If Bass EQ is active at **Post**, click **Clear** on the Bass EQ page before switching to **Pre**.
 
 !!! warning "Reloading BC/ART filters"
 

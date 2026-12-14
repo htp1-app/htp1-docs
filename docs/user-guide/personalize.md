@@ -81,6 +81,14 @@ any additional macros you have created. See [Macros](macros.md).
 An advanced option for owners comfortable with CSS. Enter custom styles here to change the
 appearance of the web UI beyond what Dark Mode and Vertical Padding offer.
 
+The following CSS classes work on the Settings pages, the Home page and its preview.
+
+- `.interface-control` targets navigation links and display options such as Dark Mode.
+- `.device-control` targets device settings such as input selection and Wi-Fi.
+- `.processing-control` targets audio controls such as volume, upmix selection and PEQ.
+
+To style device and audio controls together, use `:is(.device-control, .processing-control)`.
+
 ## Preview
 
 The preview shows the compact Home layout. On wide screens it stays beside the controls and can be

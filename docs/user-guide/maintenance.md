@@ -14,18 +14,18 @@ Open **Version history** from **System Status**. In standby, select
 **View version history and install updates**. The page's return link takes you back to
 **System Status** or standby, depending on the unit's current power state.
 
-![Version history showing V2.2.1 Final installed, earlier releases, and installation controls](images/ui-version-history.png)
+![Version history showing V2.3.0 installed, earlier releases, and installation controls](images/ui-version-history.png)
 
 ### Reading the Release List
 
-Each entry shows the version, available release date and release stage. **Installed** identifies
+Each entry shows the version and, when available, the release date and stage. **Installed** identifies
 the release on your unit; **Newer than installed** identifies later releases. Expand
 **Release notes** beneath an entry to read its changes. If notes are unavailable, the entry says so.
 
 **Show release candidates and betas** includes nonfinal releases that are still being tested.
-It is enabled initially. Turning it off hides other nonfinal entries, but your installed release
-and releases newer than it remain visible. A visible entry is therefore not necessarily a final
-release; check its release stage before installing.
+It is enabled initially. Turning it off hides older release candidates and betas. Your installed
+release, newer releases and entries without a stage label remain visible. A visible entry is
+therefore not necessarily a final release.
 
 Select **Show … older versions** below the list to reveal the remaining entries. Versions before
 2.0 are not listed. To return to the 1.x series, follow the **Downgrade page** link and the
@@ -44,7 +44,7 @@ the unit's internet connection and refresh the list.
 
 ## Installing an Update
 
-1. Read the selected release's **Release notes** and check its release stage.
+1. Read the selected release's **Release notes** and check its release stage if shown.
 2. Select **Install** for a listed newer or older release, or **Reinstall** for your current release.
 3. In the confirmation, compare **Installed now** with **Will install**. Select **Cancel** to leave
    the current version unchanged, or **Install** followed by the version number to proceed.
@@ -52,13 +52,14 @@ the unit's internet connection and refresh the list.
    **System Status** when the interface reconnects.
 
 !!! warning "Returning to an older release"
-    Settings saved by newer software may not carry over to older software. Export your configuration
+    Settings saved by newer software may not carry over to older software. Back up your settings
     before changing versions and review the selected release's requirements. Returning to version
     1.x requires the separate downgrade procedure described above.
 
 !!! tip
-    Export your configuration before updating. See [Backup and Restore](configs.md).
-    Configuration exports do not include Dirac Live filter files.
+    Back up your settings before updating. Backups containing Dirac Live filters can only be
+    restored on the same firmware build. Create a new backup after updating and keep your Dirac
+    Live project files separately. See [Backup and Restore](configs.md).
 
 ## What to Expect
 
@@ -66,8 +67,8 @@ During installation, the web interface displays progress messages and a progress
 may take several minutes. Audio and HDMI pass-through stop while the unit restarts.
 Do not disconnect power while the update is running.
 
-The HTP-1 restarts automatically when installation finishes. Open browser tabs reconnect and reload
-when the unit becomes available again.
+The HTP-1 restarts automatically when installation finishes. After this restart, open browser tabs
+reconnect and reload when the unit becomes available again.
 
 During startup, you may see **HTP-1 is starting** or **Preparing Dirac Live filters**.
 
@@ -75,6 +76,17 @@ The first startup after updating may take longer because the HTP-1 checks its st
 filters and prepares missing filter versions.
 
 Your existing settings and calibrations are preserved during a normal firmware update.
+
+!!! note
+    When upgrading to version 2.3.0, speaker mutes set in earlier versions are cleared and the
+    original trim values are restored.
+
+### Reconnecting After a Full Shutdown
+
+After a full shutdown, browser tabs showing **HTP-1 powered off** stop trying to reconnect.
+Turn the HTP-1 back on, then click **Reconnect** in each of these tabs. The controls return
+once the browser receives the current settings from the HTP-1. If **Reconnect** appears
+again, wait for startup to finish and try again.
 
 ## Upgrading from Version 1.x
 
@@ -141,6 +153,16 @@ and the download date and time. Review the archive before sharing it publicly.
 
 Send this file along when you report a problem — it gives the development team the detail needed
 to reproduce and diagnose it.
+
+The archive also contains `config.json` and, when available, `support-repair.json` for use with
+**Support repair**.
+
+!!! warning
+    Support repair replaces the entire configuration and restarts the HTP-1. The
+    `support-repair.json` file requires the exact same firmware build. For a complete
+    `config.json` file, firmware compatibility cannot be verified.
+
+For normal settings restores, use [Backup and Restore](configs.md).
 
 ### Community Discussion
 

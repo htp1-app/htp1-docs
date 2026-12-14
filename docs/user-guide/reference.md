@@ -10,7 +10,7 @@
 | Audio-Only Inputs | 2x analog stereo RCA, 3x digital coaxial, 3x digital optical, 1x AES/EBU, 1x ARC/eARC |
 | Streaming Inputs | Roon Ready®, USB audio, Bluetooth® |
 | Video Outputs | 1x HDMI ARC/eARC, 1x HDMI |
-| Audio Outputs | 16-channel balanced XLR line outputs, max level 4.0 Vrms. Unbalanced stereo analog RCA Mix Out, with independent −100 to 0 dBFS digital level, mute, and power-on volume. The Mix Out (or an XLR sub output) can also carry the Seat Shaker signal. |
+| Audio Outputs | 16-channel balanced XLR line outputs, max level 4.0 Vrms. Unbalanced stereo analog RCA Mix Out, with independent −100 to 0 dBFS digital level, mute, and power-on volume for Zone 2. The Mix Out (or an XLR sub output) can also carry the Seat Shaker signal. |
 | Triggers | 1x trigger input, 4x trigger outputs |
 | HDMI Version / HDCP™ Version | 2.0 / 2.3 |
 | Maximum Video Resolution | 4K@60Hz UHD |
@@ -65,7 +65,9 @@ Dirac Live provides four filter types. Depending on the selected filter, bass ma
 
 Note that the HTP-1 bass manager and the Dirac Live bass manager are separate processing stages. When Dirac Live is off, or a Dirac Live RC filter is loaded, the HTP-1's traditional bass manager is used. When a Dirac Live BM, BC, or ART filter is selected, the Dirac Live bass manager becomes active. The active filter type is shown as a badge, with a legend, on the Calibration page; which bass manager is active—HTP-1 or Dirac Live—is badged on the Speakers page.
 
-With an ART or BC filter loaded, PEQ placement is locked, whether it is **Pre** or **Post**. Switching placement, or editing user delay or user trim, is blocked because these changes would alter the speaker signals produced by the calibration. With Dirac Live RC and BM filters, these controls remain editable.
+An ART or BC filter stored in any speaker layout locks PEQ placement and **Post** PEQ editing.
+**Pre** PEQ remains editable. Speaker delay and trim depend on the selected slot. User adjustments
+are locked with ART or BC and remain available with RC or BM.
 
 ### Delays and Trims
 
@@ -129,12 +131,16 @@ The remote's color buttons run fixed system functions:
 
 | Button | NEC Code | Command |
 | --- | --- | --- |
-| Red | 51ae | Toggle front-panel Peak Monitor |
+| Red | 51ae | Show or clear the front-panel peak reading when available |
 | Green | 52ad | Toggle front-panel Level Meter |
 | Yellow | 53ac | Show detailed processing information |
 | Blue | 54ab | Reset HDMI |
 
-The Red button toggles Peak Monitor on the front panel. The Green button opens a separate
+Press Red to show the [front-panel peak reading](peak-monitor.md#front-panel-display). Press it
+again to hide the reading and clear any front-panel clipping warning. Red is unavailable on the
+Default theme when Auto Headroom is on.
+
+The Green button opens a separate
 Level Meter showing live channel levels. The Level Meter shows current signal activity rather
 than Peak Monitor's peak-hold measurements. Press Green again or tap the front panel to close it.
 

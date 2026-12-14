@@ -53,8 +53,9 @@ New to the HTP-1? Start with [Welcome](welcome.md), then [Basic Setup](basic-set
 | [Video Features](video.md) | UHD, EDID, Dolby Vision, and triggers |
 | [Macros](macros.md) | Recording and running command sequences |
 | [Personalize](personalize.md) | Choosing what appears in the interface |
-| [Volume Setup](volume-setup.md) | Volume limits, Reference Output Voltage, and headroom |
+| [Volume Setup](volume-setup.md) | Volume limits, Reference Output Voltage, manual headroom, and Auto Headroom |
 | [Peak Monitor](peak-monitor.md) | Watching for clipping |
+| [Speaker Activity](peak-monitor.md#speaker-activity) | Viewing speaker output levels and Dolby Atmos objects in 3D |
 | [Device Settings](device-settings.md) | Unit name, power, display, triggers, and maintenance tools |
 | [Addons](addons.md) | Installing and managing optional features |
 | [Backup and Restore](configs.md) | Saving and restoring your configuration |

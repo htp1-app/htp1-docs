@@ -21,7 +21,7 @@ If you last set up your HTP-1 with V1.x firmware, several things have changed:
 - [**Channel Levels**](channel-levels.md) adds a per-channel trim control ahead of tone controls, loudness, PEQ, bass management, and Dirac Live.
 - [**PEQ**](peq.md) can now be placed either before Dirac Live (**Pre**, the default) or after Dirac Live (**Post**).
 - [**Peak Monitor**](peak-monitor.md) is now its own page, with both Table and Bars views.
-- The [**Mix Out**](home-page.md#mix-out-volume) output has its own volume and power-on volume, independent of the main volume. It can be used as a dedicated Zone 2 output or as the output for the Seat Shaker, allowing independent level control without affecting the main listening volume.
+- When used for Zone 2, [**Mix Out**](home-page.md#mix-out-volume) has its own volume, mute and power-on volume, independent of the main outputs. You can also use Mix Out for the Seat Shaker, which has its own trim and follows Main Mute.
 - A simple [mobile remote control](integrations.md#mobile-remote) app is available at `http://<your-htp1-ip>/remote/`.
 - V2.x also delivers major improvements to audio processing, calibration, playback reliability, and system control.
 
