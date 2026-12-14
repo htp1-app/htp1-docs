@@ -31,8 +31,7 @@ The best way to become familiar with the HTP-1 is to simply start using it! Befo
 4. Using a Cat5e or Cat6 Ethernet cable (not included), plug one end into the ETHERNET jack on the rear panel, then plug the other end into your Wi-Fi® router or Ethernet switch.
 
     !!! note
-        Version 2.2.0 restores gigabit Ethernet operation. For connection problems and older-software
-        workarounds, see [Network → Ethernet](network.md#ethernet).
+        For help with connection problems, see [Network → Ethernet](network.md#ethernet).
 
 5. Using an HDMI Cable (not included), plug one end into the input on your HDMI® display, then plug the other end into HDMI OUTPUT 1 on the rear panel. A "Premium High Speed" HDMI cable is specified for UHD/4K operation.
 
@@ -45,7 +44,7 @@ The best way to become familiar with the HTP-1 is to simply start using it! Befo
 9. Ensure that the Master Power Switch on the rear panel is in the OFF position (O side depressed).
 10. Plug the included AC Power Cord into the C14 power connector on the rear panel, then plug the other end into a nearby AC power outlet.
 11. Plug in and power on all connected devices. Start video playback on your video source device.
-12. Flip the Master Power Switch on the rear panel to the ON position (I side depressed) to boot the system. You should see the Monolith logo displayed on the front panel within seconds after pressing the power switch. The front panel power switch should begin flashing blue. Startup normally takes about a minute. During startup, the front panel may show **Almost ready** or **Preparing Dirac Live filters** before the main screen appears, and the web interface shows **HTP-1 is starting** with the current step, such as **Preparing Dirac Live filters**. The first startup after updating can take several minutes while missing Dirac Live filter versions are prepared. Once the unit has finished booting, the Front Panel LCD Display will look similar to the display in the [Product Overview](product-overview.md) section. The blue light on the front panel power switch goes dark again when the unit is ready.
+12. Flip the Master Power Switch on the rear panel to the ON position (I side depressed) to boot the system. You should see the Monolith logo displayed on the front panel within seconds after pressing the power switch. The front panel power switch should begin flashing blue. Startup normally takes about a minute. During startup, the front panel shows **Starting up** with the current step, such as **Loading Dirac Live filters**. The web interface shows **HTP-1 is starting** with the current step, such as **Preparing Dirac Live filters**. The first startup after updating can take several minutes while missing Dirac Live filter versions are prepared. Once the unit has finished booting, the Front Panel LCD Display will look similar to the display in the [Product Overview](product-overview.md) section. The blue light on the front panel power switch goes dark again when the unit is ready.
 13. For normal operation, use the Power/Standby Button on the front panel to turn the unit on or put it into standby, rather than using the Master Power Switch on the rear panel.
 
     **Fast Start** controls startup time and standby power consumption. See [Device Settings → Power](device-settings.md#power) for the differences between the two standby modes and how to enable Fast Start.
@@ -80,9 +79,10 @@ The [Network](network.md#wi-fi) chapter gives further information on Wi-Fi, in t
 2. Connect an Ethernet cable to the HTP-1 so that your router can assign an IP address.
 3. Following the boot steps above, boot up the HTP-1 and open its web interface.
 4. Click the **gear** icon in the top-left corner of the Home page to open settings, then choose **Network** from the sidebar (setup group). There will be a short delay as the network system is prepared. You should see your wired Ethernet connection described under **Current Settings**.
-5. Scroll down to the **Wi-Fi** section. Turn Wi-Fi on, and confirm DHCP is enabled. Under **Manage Wi-Fi Networks** you should see your local Wi-Fi networks listed.
-6. Choose a network (an SSID). Enter the password — there is an option to show it as you type. Click **Configure Network**. After a brief delay, the network appears in the list of configured networks and is described as connected. The front panel of the HTP-1 should display the Wi-Fi address on the **Help** screen after tapping the **?** icon in the top right. (The **Connect**, **Disconnect** and **Forget** buttons in the configured-network list are used afterward, to manage a Wi-Fi network you have already set up.)
-7. You can now remove the wired Ethernet connection. If necessary you can move the HTP-1 to its final location and continue with the audio and video connections.
+5. Scroll down to the **Wi-Fi** section. Turn Wi-Fi on and set **Country Code for Wireless Regulatory Settings** to your country.
+6. Under **Available Networks**, select your network. If the **Password** field appears, enter the password. Use **Show password** to check what you typed. Click **Connect** below the list.
+7. Wait for **(Connected)** beside your network in **Configured Networks**. Select it and check that **Use DHCP** is on. Tap the **?** icon at the top right of the front panel to check the Wi-Fi address on the **Help** screen. See [Manage Wi-Fi Networks](network.md#manage-wi-fi-networks) for the saved network controls.
+8. You can now remove the wired Ethernet connection. If necessary you can move the HTP-1 to its final location and continue with the audio and video connections.
 
 ## Update the Firmware
 

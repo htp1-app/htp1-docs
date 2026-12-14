@@ -11,15 +11,17 @@ The layout table on the Speakers page is read-only — the checkboxes, crossover
 
 ## The Edit Speaker Layout Dialog
 
-![Edit Speaker Layout dialog with speaker checkboxes and size buttons](images/ui-speakers-layout-dialog-crop.png)
+![Edit Speaker Layout dialog showing crossover fields, Seat Shaker, information icons and the warning for unsaved changes](images/ui-speakers-layout-dialog-crop.png)
 
 The dialog lists every possible speaker in three groups — Main Speaker Outputs, Surround Speaker Outputs, and Upper Speaker Outputs — each with up to three controls per row:
 
-1. **Presence checkbox.** Click the speaker's row or its checkbox to enable or disable it. A speaker you can't currently enable shows a question-mark icon; hover it to see why (see [Valid Speaker Configurations](speaker-configuration.md#valid-speaker-configurations) for the underlying rules).
+1. **Presence checkbox.** Click the speaker's row or its checkbox to enable or disable it. A speaker you can't currently enable shows an information icon; hover it to see why (see [Valid Speaker Configurations](speaker-configuration.md#valid-speaker-configurations) for the underlying rules).
 2. **Crossover frequency (fc).** A numeric field, range **40–200 Hz**, that sets the corner frequency of that speaker's high-pass filter. It only appears for speakers set to **Dolby** (Dolby Atmos Enabled) or **Small**—**Large** speakers are full-range and do not use a crossover. Subwoofers have no crossover field of their own; their low end is handled by the **LPF for LFE Channel** control described in [Bass Management](bass-management.md).
 3. **Size buttons — Dolby / Small / Large.** Choose **Large** for a full-range speaker that needs no bass redirection, **Small** for a speaker that should hand its low frequencies to the subwoofer(s), or **Dolby** for a Dolby Atmos Enabled speaker. The **Dolby** button only appears for **top** speaker groups — a wall-mounted "high" speaker cannot be Dolby Atmos Enabled.
 
-Changes you make in the dialog are staged, not applied immediately. A warning banner appears once you have unsaved changes: *"You have unsaved changes. Click Save to apply them. Updating speaker layout may take up to 5 minutes."* Click **Save** to send the change to the HTP-1, or **Cancel** to discard it.
+When Seat Shaker is assigned to a **Sub Out**, hover over the couch icon to see which subwoofer output it uses. The adjacent information icon explains how to make that output available for another subwoofer.
+
+Changes you make in the dialog are staged, not applied immediately. A warning banner appears once you have unsaved changes: *“Updating speaker layout may take up to 5 minutes.”* Click **Save** to apply your changes. Click **Cancel**, press **Esc** or click outside the dialog to discard them.
 
 While the dialog is open it also tells you whether the layout you're building has a matching Dirac Live filter:
 

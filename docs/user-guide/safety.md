@@ -27,7 +27,7 @@ Please read this entire manual before using this device, paying extra attention 
     - This device has no user serviceable parts. Do not attempt to open, service, or modify this device.
 
 !!! warning "Factory reset"
-    A factory reset on **Device Settings** deletes all saved Dirac Live calibrations along with your other settings. Back up your configuration first, from the **Configs** page.
+    A factory reset on **Device Settings** deletes all saved Dirac Live calibrations along with your other settings. Before resetting the unit, click **Back up settings** on the **Device Settings** page and save your Dirac Live project files separately.
 
 !!! warning "Hearing safety"
     Before using the **Signal Generator**, changing processing settings, or setting up a **Seat Shaker** on the Mix Out RCA output, mute all speakers on the **Calibration** page. Until the levels have been verified, the output may be much louder than expected.

@@ -70,7 +70,9 @@ show the slot name and, where available, its filter-type abbreviation: ART, BC, 
 ## Run Macro
 
 **Run Macro** assigns a saved macro to this input. Choose **None** to disable the assignment. Both
-remote-button macros and additional macros can be selected.
+remote-button macros and additional macros can be selected. If the selected macro contains a
+[remote action](macros.md#adding-remote-actions), the HTP-1 skips the entire macro, including
+any recorded setting changes. Run it from the Home page instead.
 
 The HTP-1 applies the input's listening mode, lip-sync delay, and filter-slot defaults when the input
 is selected while powered on, then runs its assigned macro. This works with the web interface closed.
@@ -157,9 +159,11 @@ handle it well.
 
 Bluetooth devices — such as a phone for casual music playback — are connected from this page.
 
-**Discoverable Timeout** sets, in seconds, how long the HTP-1 stays visible to nearby devices after
-you turn on discovery. Enter 0 to make it always discoverable. Press **Enable Bluetooth Discovery**
-to start the discoverable window.
+Turn on **Discoverable for pairing** to make the HTP-1 visible to nearby Bluetooth devices for two
+minutes. The switch turns off automatically. You can turn it off earlier without interrupting
+existing Bluetooth connections.
+
+![Bluetooth Settings with Discoverable for pairing turned on](images/ui-inputs-bluetooth-crop.png)
 
 Your mobile device should now be able to see the HTP-1 and pair with it. A pairing-request prompt
 appears in the web UI when a device asks to pair — accept it there.

@@ -6,7 +6,7 @@
 
 1. **LCD Display:** This 5" touchscreen displays the volume level, selected input, upmix selection, and various other system statuses. See [Front Panel Display](#front-panel-display) below for details.
 2. **Power Button:** If the **Master Power Switch** on the rear panel is in the **ON** position, the front panel **Power Button** turns the unit on or puts it into standby. A blue LED illuminates the power button while the unit is powering on or powering off. The LED is extinguished when the unit reaches a stable state.
-3. **Volume Knob:** Rotate the **Volume Knob** counterclockwise to decrease the volume level or clockwise to increase the volume level.
+3. **Volume Knob:** Rotate the **Volume Knob** counterclockwise to decrease the volume level or clockwise to increase the volume level. During normal playback, the first volume step also clears Main Mute.
 4. **IR Receiver:** The **IR Receiver** accepts infrared signals from the included **IR Remote Control**.
 
 ## Front Panel Display
@@ -16,9 +16,9 @@
 The touchscreen shows the current input, program format, volume, upmix selection, and other system status information, and doubles as a set of touch controls:
 
 - **Help icon (top right):** Tap to open the Help screen, which shows network information and lets you reset the network connections. The icon turns red when no network connection is available.
-- **Peak monitoring icon (top left):** Tap to start or stop Peak Monitor. While active, the display shows the highest peak level and its channel. See [Peak Monitor](peak-monitor.md#front-panel-display) for details.
+- **Waveform icon (top left):** Tap to show the highest peak level and its channel. Tap again to clear the reading and any clipping warning. With Auto Headroom on, the Default theme shows **HR** and the reserve here. See [Peak Monitor](peak-monitor.md#front-panel-display) for details.
 - **Input source display (top center):** Tap to show video input details. This area also shows if the signal generator is on. Tap twice to view detailed playback and processing information.
-- **Master volume level (center):** Tap to mute your HTP-1. Tap again to unmute. When muted, the display changes from white to red. The displayed value uses the Zero Point scale configured in [Volume Setup](volume-setup.md). Reference Output Voltage describes a 0 dBFS sine wave at internal 0 dB master volume; it is not a measurement of the current audio output.
+- **Master volume level (center):** Tap to mute the main outputs. Tap again to unmute. When muted, the display changes from white to red. The displayed value uses the Zero Point scale configured in [Volume Setup](volume-setup.md). Reference Output Voltage describes a 0 dBFS sine wave at internal 0 dB master volume; it is not a measurement of the current audio output.
 - **Input format (middle left):** Tap to show more details.
 - **Output format (middle right):** Tap to show more details.
 - **Audio input details (bottom left):** Tap to show more information about the audio input. Tap twice to view detailed playback and processing information.
@@ -38,7 +38,7 @@ The remote's color buttons provide shortcuts to several front-panel functions. S
 2. **ANALOG INPUTS:** Two pairs of RCA analog stereo jacks for connecting an analog stereo audio source.
 3. **COAXIAL/OPTICAL DIGITAL INPUTS:** Three digital coaxial and three digital optical S/PDIF audio inputs for connecting digital audio sources. All six inputs are active and can be independently selected.
 4. **AES/EBU DIGITAL INPUT:** Three-pin XLR jack for connecting an audio device that outputs an AES/EBU (aka AES3) digital audio signal.
-5. **MIX OUT:** One pair of RCA analog stereo jacks for connecting a stereo amplifier or powered speakers. The main signal is mixed down to a stereo signal. Mix Out has its own volume and power-on volume, independent of the main outputs, set from the Home page and the Volume Setup page. Mix Out can also carry the Seat Shaker signal instead, in normal or differential mode.
+5. **MIX OUT:** One pair of RCA analog stereo jacks for connecting a stereo amplifier or powered speakers. The main signal is mixed down to a stereo signal. When used for Zone 2, Mix Out has its own volume and power-on volume, independent of the main outputs, set from the Home page and the Volume Setup page. Mix Out can also carry the Seat Shaker signal instead, in normal or differential mode.
 6. **TRIGGER INPUT:** A 3.5mm trigger input turns the HTP-1 on when a 12V signal is applied. The HTP-1 will go into standby mode when the trigger signal is removed. Note that the **Master Power Switch** on the rear panel must be in the **ON** position for the trigger signal to turn the HTP-1 on.
 7. **TRIGGER OUTPUTS:** Four 3.5mm jacks send a 12V trigger signal when the HTP-1 is powered on. These triggers are typically used to power on the power amplifiers. Each trigger can be set not to switch on automatically, or to switch on after a delay; see [Amplifier Triggers](device-settings.md#amplifier-triggers).
 8. **HDMI OUTPUTS:** Two HDMI® outputs for connecting HDMI displays. The "HDMI 1" output supports the Audio Return Channel (ARC)/Extended Audio Return Channel (eARC) HDMI features, which receive audio signals from the connected display. This is necessary if you are going to stream video from an app on your TV or if you are receiving over-the-air television broadcasts using an HD antenna. The **System Status** page reports eARC connection status if you need to troubleshoot this link.
@@ -60,11 +60,11 @@ The remote's color buttons provide shortcuts to several front-panel functions. S
 1. **POWER:** Press the **POWER** button to turn the unit on or to put it into standby mode.
 2. **USER INPUTS:** Press the number buttons to select individual inputs. The numbers map to the visible inputs, from left to right, on the web interface Home page. Press the **LAST** button to select the last input used.
 3. **INFO:** Press the **INFO** button once for playback details and twice for audio processing status.
-4. **COLORS:** **Red** toggles front-panel Peak Monitor, **Green** toggles the live Level Meter, and **Yellow** shows detailed audio processing information. **Blue** resets the HDMI subsystem. See [Remote Color Button Functions](reference.md#color-buttons-and-a-d-preset-buttons).
+4. **COLORS:** **Red** shows or clears the front-panel peak reading when available, **Green** toggles the live Level Meter, and **Yellow** shows detailed audio processing information. **Blue** resets the HDMI subsystem. See [Remote Color Button Functions](reference.md#color-buttons-and-a-d-preset-buttons).
 5. **HDMI+:** Press the **HDMI+** button to cycle forward through the eight HDMI® inputs as well as the TV input. When using this button the interface will display the HDMI input that will be selected after a short timeout period expires (about 3 seconds). This allows the user to rotate through the input options without actually changing the input (which can slow things down). This delayed input change only applies to this button, not any of the other + buttons.
 6. **SURROUND MODES:** Press the buttons to select the **NATIVE**, **DTS**®, **DIRECT**, **DOLBY**®, or **AURO-3D**® surround modes.
 7. **SPDIF+:** Press the **SPDIF+** button to cycle forward through the digital audio inputs. The cycle order is **COAXIAL 1**, **COAXIAL 2**, **COAXIAL 3**, **OPTICAL 1**, **OPTICAL 2**, **OPTICAL 3**, and **AES/EBU**.
-8. **MASTER:** Press the **+** button to increase the **MASTER** volume level or press the **-** button to decrease the **MASTER** volume level. Hold either button to change the volume in steady 1 dB steps.
+8. **MASTER:** Press the **+** button to increase the **MASTER** volume level or press the **-** button to decrease the **MASTER** volume level. Hold either button to change the volume in steady 1 dB steps. During normal playback, the first volume step also clears Main Mute.
 9. **LETTERS:** The **A**, **B**, **C**, and **D** buttons run whatever is assigned to those slots on the **Macros** page.
 10. **DIRAC:** Press the **DIRAC** button to cycle Dirac Live through Off → On → Bypass → Off.
 11. **NIGHT:** Pressing the **NIGHT** button rotates between off, auto, and on. Night mode is designed for low volume movie viewing. See more details under *Audio Features*.
@@ -74,7 +74,7 @@ The remote's color buttons provide shortcuts to several front-panel functions. S
 15. **STRM+:** Press the **STRM+** button to cycle through the **Roon**®, **Bluetooth**®, and **USB** streaming inputs.
 16. **ANALOG+:** Press the **ANALOG+** button to toggle between the two analog audio inputs.
 17. **DIALOG:** Press the **+** button to increase the **DIALOG** volume level or press the **-** button to decrease the **DIALOG** volume level.
-18. **MUTE:** Press the **MUTE** button to turn audio muting of all speakers on or off.
+18. **MUTE:** Press the **MUTE** button to mute or unmute the main outputs. A Seat Shaker on [Mix Out](home-page.md#mix-out-volume) follows Main Mute. Zone 2 keeps its own mute setting.
 19. **NUMBERS:** The preset **1**, **2**, **3**, and **4** buttons run whatever is assigned to those slots on the **Macros** page.
 
 ## Web Interface
@@ -89,13 +89,13 @@ The Home page is what you land on, and what most day-to-day control happens from
 
 - In desktop mode, the top-left and top-right corners can show the current input name or the unit name, as chosen on Personalize.
 - **Program Format** and **Listening Format** status cards report the incoming and actual decoded formats. A **Video** status card can also appear here, if enabled on Personalize.
-- The **Volume** readout sits in the center, with tap targets on either side to step it up or down. If Mix Out is enabled, a second **Mix Out Volume** control appears below it.
-- **Input Select** and **Upmix Select** button rows choose the active input and upmix mode. Which inputs and upmixes appear, and in what order, is set on the [Inputs](inputs.md) and [Upmix](upmix.md) pages.
+- The **Volume** readout sits in the center, with tap targets on either side to step it up or down. If you enable **Mix Out volume** in Personalize, a second **Mix Out Volume** control appears below it.
+- **Input Select** and **Upmix Select** button rows choose the active input and upmix mode. Use **Show on Home** on the [Inputs](inputs.md) and [Upmix](upmix.md) pages to choose which buttons appear.
 - The **Sound Controls** section holds the buttons chosen on Personalize, such as **Dirac Live** (a three-state on / bypass / off control), **PEQ**, **Loudness**, **Dialog Enhance**, and **Night** (off / auto / on). See [Sound Controls](home-page.md#sound-controls) for the full list.
-- If you have Dirac Live calibrations saved, a **Dirac Live Slot Select** row lets you switch between them directly from Home.
+- The **Dirac Live Slot Select** row shows the slots you enable in [Personalize](personalize.md#calibration-slot-buttons), including uncalibrated slots.
 - Rows of **macro** buttons can also appear here, if you have set any up.
 
-Which of these rows appear, and in what order, is controlled from the **Personalize** page. You may also see transient banners across the top of the screen — for example when the signal generator is left on, a macro is recording, or a Dirac Live calibration is in progress — reminding you that something is active elsewhere in the system.
+You may also see transient banners across the top of the screen — for example when the signal generator is left on, a macro is recording, or a Dirac Live calibration is in progress — reminding you that something is active elsewhere in the system.
 
 ### Settings
 
@@ -104,7 +104,8 @@ Click the **gear** icon (labeled **Settings**) in the top-left corner of the Hom
 | Group | Pages |
 |---|---|
 | Speakers & audio | Speakers, Calibration, Channel Levels, Signal Generator, PEQ, Seat Shaker, Bass EQ, Tone Control, Loudness, Upmix |
-| Setup | Inputs, Network, Macros, Personalize, Volume Setup, Peak Monitor, Device Settings |
+| Setup | Inputs, Network, Macros, Personalize, Volume Setup, Device Settings |
+| Monitoring | Peak Monitor, [Speaker Activity](peak-monitor.md#speaker-activity) |
 | Optional features | [Addons](addons.md) |
 | Status & help | System Status, Help |
 

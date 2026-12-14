@@ -27,8 +27,8 @@ A few practical consequences follow from a product that improves after purchase:
   software.
 - **Old advice outlives the problem it solved.** Workarounds circulate for years after the
   underlying bug is fixed. Setup steps you find elsewhere may be solving a problem your unit no
-  longer has — the gigabit Ethernet DHCP issue described in
-  [Basic Setup](basic-setup.md) is a good example.
+  longer has. For example, you can use DHCP over [gigabit Ethernet](network.md#ethernet)
+  without limiting the connection to 100 Mbit/s.
 - **Improvements arrive when they are ready.** There is no fixed release calendar.
 
 ## Many Builds Are in the Field

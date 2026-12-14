@@ -44,15 +44,14 @@ If your amplifier has a single RCA input, select **Mix Out** and use either RCA 
     displays the settings it will use — the Content selection stays lit, for example — but nothing
     can be changed until an output other than Off is chosen.
 
-!!! note "Known issue"
-    In version 2.2.0, Mix Out can still produce brief noise bursts during some transitions,
-    particularly while the seat shaker is enabled.
-
 ## Mute
 
 **Mute** silences the seat shaker without changing the Output selection, so you can quickly compare
 how the system sounds with and without the seat shaker. It becomes available once an output other
 than Off is chosen.
+
+With **Mix Out** or **Mix Out Diff** selected, Main Mute also silences the seat shaker.
+If **Mute** is on here, the seat shaker stays silent when you unmute the main outputs.
 
 ## Input Source
 
@@ -67,7 +66,7 @@ Choose what the seat shaker plays.
 ## Response Chart
 
 The chart on the page shows the seat shaker's frequency response in real time, combining the LPF
-setting and the PEQ bands below it. Use it to see the effect of a filter change before you feel it.
+setting and the active PEQ bands. Use it to see the effect of a filter change before you feel it.
 
 ## Available Bands and PEQ
 
@@ -83,27 +82,34 @@ Each band has the following controls:
 | Gain | −20 to +12 dB | Hidden for filter types that have no gain (All Pass, LPF, HPF). |
 | Q | 0.1–10 | Hidden for the All Pass 1st Order type. |
 | Filter Type | PEQ, Low Shelf, High Shelf, All Pass 1st Order, All Pass 2nd Order, LPF, HPF | Changing type shows or hides the Gain and Q fields as needed. |
-| Reset | — | Returns that single band to its default (50 Hz, 0 dB, Q 1, PEQ). |
+| Reset | — | Returns that single band to its default (50 Hz, 0 dB, Q 1, PEQ) and turns Bypass off. |
+| Bypass | on/off | Turns off just that band and keeps its settings. Turn Bypass off to use or edit the band again. |
 
-Click the gear icon at the right of a band's row to expand it into sliders with step buttons, for
-finer adjustment than the number fields allow.
+![Seat Shaker band 1 bypassed with its values retained and preset 1 marked as modified](images/ui-seat-shaker-bypass-crop.png)
+
+Click the gear icon on a band's row, or **Show sliders** on a phone, to adjust the band
+with sliders and step buttons.
 
 !!! warning
-    Large EQ boosts can cause digital clipping. Watch the level with **Peak Monitoring** after
-    adding gain to any band.
+    Large EQ boosts can cause digital clipping. Click **Show Peak Monitor** to check the level
+    after adding gain to any band.
 
 ## Presets
 
-Six preset slots store a complete seat shaker setup: content, LPF, delay, LFE gain, trim, polarity,
-band count, and all PEQ bands.
+Six preset slots store the seat shaker settings, including content, LPF, delay, LFE gain, trim,
+loudness, polarity, band count and all PEQ bands with their **Bypass** settings.
 
-- Select **Preset 1**–**6** to recall a stored setup.
+- Select **Preset 1**–**6** to recall a stored setup. Switching to an empty slot loads the defaults.
 - **Save** asks which of the six slots to save the current settings into.
 - **Clear** asks you to confirm, then removes the saved data from the active preset and returns the
   page to defaults.
 
-A preset button changes color when its stored settings differ from what is currently on the page,
-so you can tell when you have made changes that have not been saved.
+The active preset button turns yellow when your settings differ from the saved preset,
+including when you change **Bypass**. Save any changes you want to keep before restarting.
+At startup, the HTP-1 reloads the active preset. If the slot is empty, it keeps the current settings.
+
+[Settings backups](configs.md#back-up-settings) preserve bypass settings for both the current
+bands and saved presets. Older presets and backups without bypass settings load with **Bypass** off.
 
 ## LPF
 
@@ -139,20 +145,21 @@ as swapping the input wires on your seat shaker.
 
 ## Peak Monitoring
 
-**Peak Monitoring** lets you watch the seat shaker signal level to prevent clipping. The indicator
-turns red when the signal exceeds 0 dBFS, showing that clipping is occurring. Lower the **Trim**
-setting to keep the signal below this threshold for optimal performance without distortion. While
-Peak Monitoring is on, **Clear Peak** resets the displayed peak.
+Click **Show Peak Monitor** to watch the seat shaker signal level. The peak reading turns red
+at or above 0 dBFS or when clipping is detected. Lower **Trim** to keep peaks below 0 dBFS.
+
+**Clear Peak** resets only the peak shown on this page. Click **Hide Peak Monitor** to close
+the meter.
 
 ## Setting Levels and Headroom
 
-The XLR outputs combine analog and digital volume control. Full configured digital headroom is
-preserved up to Highest playback volume that preserves digital headroom, shown in Volume Setup.
-Above that threshold, available headroom decreases and clipping may occur. Loudness and other
+The XLR outputs combine analog and digital volume control. [Auto Headroom](volume-setup.md#auto-headroom)
+includes Seat Shaker peaks when the shaker uses a **Sub Out**. With **Preserve Headroom** off,
+available headroom decreases at higher master volumes and clipping may occur. Loudness and other
 volume-dependent processing can also change peak readings.
 
-The Seat Shaker signal on Mix Out RCA uses digital volume control. Check it at the loudest master-volume
-level you plan to use. Peak Monitor measures digital sample peaks, not analog output-stage
+The Seat Shaker signal on Mix Out RCA uses digital volume control and is excluded from Auto Headroom.
+Check it at the loudest master-volume level you plan to use. Peak Monitor measures digital sample peaks, not analog output-stage
 clipping.
 
 !!! warning "Hearing safety"

@@ -155,6 +155,8 @@ Bass Control and ART are optional, separately licensed upgrades.
 14. Save the session as a Dirac Live "project" on your PC before you exit. Each project contains one
     calibration session and is tied to your HTP-1's serial number. A project can't be transferred to
     a different serial number, but you can ignore the warning that results from changing the name.
+    The HTP-1 [settings backup](configs.md#back-up-settings) includes the installed filters for the
+    current speaker layout but does not include your Dirac Live project files.
 15. Close the Dirac Live app. The read-only banner on the HTP-1 should clear. If it doesn't, launch
     the Dirac Live app again, then close it.
 16. Open the HTP-1 web interface and go to **Settings → Calibration**. If a calibration
@@ -333,6 +335,12 @@ families.
 After a firmware update, the HTP-1 checks the filters for the current speaker layout and prepares
 any missing versions. This can take several minutes during the first startup. Missing versions may
 also be prepared automatically when the unit is idle.
+
+During background filter preparation, the **Speakers** and **Calibration** pages show the sample
+rate and slot number of the filter being prepared. This may be a different slot from the one
+currently selected.
+
+![Calibration showing preparation of the 44.1 kHz Dirac Live filter for slot 2 while slot 1 is selected](images/ui-dirac-preparing-crop.png)
 
 Missing filters normally load automatically when nothing is playing. If the selected input
 continuously reports playback, the interface offers **Load now**. Loading pauses room correction

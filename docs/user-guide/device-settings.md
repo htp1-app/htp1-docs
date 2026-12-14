@@ -62,9 +62,12 @@ configuration, and resets front-panel text to white.
 Set the HTP-1's **Time Zone** from the list. This affects log timestamps and any scheduled
 maintenance the unit performs in the background.
 
-## Import/Export Configuration
+<div id="importexport-configuration"></div>
 
-Save your configuration to a file or restore a saved one. See [Backup and Restore](configs.md).
+## Settings Backup and Restore
+
+Click **Back up settings** to save your settings and installed Dirac Live filters to a file. Click
+**Restore settings** to preview and restore a saved backup. See [Backup and Restore](configs.md).
 
 ## Danger Zone
 
@@ -76,10 +79,13 @@ The Danger Zone holds tools for troubleshooting and reset. Each asks you to conf
 | Restart Dirac Live Server | Restarts the Dirac Live server if you're seeing issues with Dirac Live filters. Takes about 30 seconds. |
 | Reload Dirac Live Filters | Reload Dirac Live Filters reloads the selected calibration for the current source sample rate and then re-enables filtering. Audio is muted briefly while it loads. Use the recovery action offered for the current status. |
 | Restart avController | Restarts the avController component — the part of the system that handles most day-to-day control. Faster than a full reboot, taking about 60 seconds. |
+| Support repair | Replaces the entire configuration and restarts the HTP-1. Use `support-repair.json` from the same firmware build or a complete `config.json`. See [Downloading Logs](maintenance.md#downloading-logs). |
 | Factory Reset | Resets all settings to factory defaults and reboots the unit automatically. Network settings are left unchanged. |
 
 !!! warning
-    Factory Reset deletes your Dirac Live calibrations as well as other settings. A configuration
-    export does not include the actual Dirac Live filter files, so importing a saved JSON
-    configuration cannot restore deleted calibrations. Save your Dirac Live project files separately
-    before resetting the unit. See [Backup and Restore](configs.md).
+    Factory Reset deletes your Dirac Live calibrations as well as other settings. Back up your
+    settings before resetting the unit. The backup includes installed Dirac Live filters for the
+    current speaker layout only.
+
+    Save your Dirac Live project files separately. See [Backup and Restore](configs.md) for filter
+    restore requirements.

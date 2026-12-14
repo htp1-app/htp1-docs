@@ -5,11 +5,10 @@ It shows what the HTP-1 is doing right now and gives you quick control over volu
 and a handful of other settings. The Home page always uses a dark display style, even if you
 have turned off [Dark Mode](personalize.md#interface-settings) on the [Personalize](personalize.md) page.
 
-Almost everything on this page is optional. What appears here — which status cards, which
-mode buttons, which Dirac Live slots and macros — is controlled from the [Personalize](personalize.md)
-page.
+Almost everything on this page is optional. Use [Personalize](personalize.md) to choose whether to show the
+Video status card and which sound controls, Dirac Live slots and macros appear here.
 
-![Home page showing status cards, volume control, input and upmix buttons, sound controls, and macros](images/ui-home.jpg)
+![Home page showing status cards, volume control, input and upmix buttons, and sound controls](images/ui-home.jpg)
 
 ## Status Cards
 
@@ -47,6 +46,7 @@ button to change the volume continuously. Tap the dB reading between the two but
 mute or unmute.
 
 While muted, the volume reading remains visible with a **muted** label. Tap the reading again to unmute.
+During normal playback, the first step up or down in Main Volume also unmutes the main outputs.
 
 The displayed Main Volume uses the scale configured with Zero Point on the Volume Setup page.
 
@@ -61,13 +61,22 @@ below the main volume, labeled Mix Out Volume. It works the same way — press, 
 tap the dB reading to mute — but it controls the level of the Mix Out output rather than the
 main speaker outputs. Turn this display on or off from Personalize.
 
-Mix Out also keeps its volume reading visible while muted. Muting Mix Out does not mute the main
-outputs, and Mix Out stays muted when you unmute Main Volume.
+Mix Out also keeps its volume reading visible while muted. When you use Mix Out for Zone 2,
+muting Mix Out does not mute the main outputs. Muting or unmuting the main outputs does not
+change the Zone 2 mute setting. During normal playback, changing Mix Out Volume unmutes Zone 2.
+
+When the [Seat Shaker](seat-shaker.md#mute) uses Mix Out, it follows Main Mute.
+When you switch back to Zone 2, the HTP-1 restores its previous mute setting.
 
 Mix Out has a range of −100 to 0 dBFS and is not affected by the Main Volume Zero Point setting.
 
 The optional **−3** and **+3** buttons also appear here when enabled in Personalize,
 and apply single 3 dB steps to Mix Out Volume.
+
+!!! note
+    If the HTP-1 holds audio muted after [restoring Dirac Live filters](configs.md#restoring-dirac-live-filters),
+    review the filters, then tap each volume reading to unmute that output. Changing the volume
+    does not release this mute.
 
 ## Input Select
 

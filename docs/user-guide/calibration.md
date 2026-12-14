@@ -18,7 +18,7 @@ delay and trim settings remain available.
 ### Naming a Slot
 
 You can give any filter slot a custom name, whether it contains a Dirac Live calibration or not.
-Select the slot, click the pencil (Rename) control, enter a name, and save it.
+Select the slot, click the pencil (Edit) control, enter a name and click **Rename**.
 
 A custom name replaces the displayed slot name but does not change the calibration name stored by
 Dirac Live. The original Dirac Live name remains available as additional information. Clearing the
@@ -26,7 +26,25 @@ custom name restores the Dirac Live name, or the default name **Slot N** if no c
 
 Renaming is temporarily unavailable while Dirac Live is loading or switching filters.
 
-![Custom slot name Movie Night with the original Dirac Live filter name retained in the rename editor](images/ui-calibration-slot-rename-crop.png)
+![Slot editor showing the custom name Movie Night and the Cancel, Rename and Delete buttons](images/ui-calibration-slot-rename-crop.png)
+
+### Deleting a Dirac Live Filter
+
+Close the Dirac Live app. Select the slot containing the filter you want to delete, click the
+pencil (Edit) control and click **Delete**.
+
+Check the slot number and filter name, then click **Delete** to confirm.
+
+![Confirmation dialog for deleting the Dirac Live filter from slot 2](images/ui-calibration-filter-delete-crop.png)
+
+Deleting a filter removes its calibration data, custom slot name and notes. References to the slot
+in input defaults, presets and macros are also cleared.
+
+The empty slot remains selected and Dirac Live switches off. Manual delay and trim settings and
+the filters in other slots are preserved.
+
+If the deletion cannot be verified, check the slot on the Calibration page and the mute status
+before trying again.
 
 ## Notes
 
@@ -104,20 +122,27 @@ Options described below.
 
 ### Bulk Edit
 
-Bulk Edit applies one delay or trim value to several speakers at once. Select the speakers you want
-in **Target Channels**, enter a value, and click **Apply User Delay to Selected Speakers** or
-**Apply User Trim to Selected Speakers**. It respects the same BC/ART lockout as the per-speaker
-fields.
+Bulk Edit applies one delay or trim value to several speakers at once. Under **Speakers**, select
+the speakers you want to adjust. Use **Select all** or **Clear selection** to change the entire
+selection.
 
-### Mute All / Unmute All / Invert Mute
+Enter a value and click **Set delay** or **Set trim**. The same BC/ART restrictions apply as for
+individual speakers. Seat Shaker is excluded from Bulk Edit.
 
-Three buttons let you manage mutes across every speaker at once: **Mute All Speakers**, **Unmute All
-Speakers**, and **Invert Mute on All Speakers** (mutes everything that was unmuted and unmutes
-everything that was muted). Muting a speaker preserves its trim, so unmuting restores the same value.
-These buttons also include Seat Shaker when it is assigned to a subwoofer output.
+<div id="mute-all-unmute-all-invert-mute"></div>
+
+### Mute Speakers
+
+**Mute all** mutes every speaker. **Unmute all** unmutes every speaker. **Invert mutes** reverses
+the mute state of each speaker.
+
+Speaker mutes apply directly to the outputs and are shared across all calibration slots. Muting a
+speaker preserves its trim. Speaker mutes are cleared when the HTP-1 is switched off or restarted.
+
+When Seat Shaker is assigned to a **Sub Out**, these buttons also control its separate mute setting.
 
 ### Advanced PEQ Options
 
-The **Change PEQ Configuration** button opens the same dialog described in
+The **PEQ Placement** button opens the same dialog described in
 [PEQ](peq.md#peq-placement), for choosing whether PEQ runs pre or post the Dirac Live
 filter.
